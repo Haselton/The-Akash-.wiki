@@ -92,6 +92,7 @@ nathaniel@haseltonmediagroup.com
 - Act as a liaison between developers, designers, and other team members.
 
 **Lead Developer**:
+Position is open send 
 - Oversee the technical development of the project.
 - Choose the technology stack, frameworks, and libraries.
 - Architect the P2P network and AI image generation components.

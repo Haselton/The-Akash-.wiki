@@ -84,6 +84,8 @@ By defining and adhering to this scope, the project can aim to create a decentra
 Building an open-source P2P AI image generator to combat censorship and ensure high-quality image generation is a complex endeavor that requires a multidisciplinary team. Here are some key titles and tasks for team members:
 
 **Project Lead / Product Manager**:
+Nathaniel Haselton 
+nathaniel@haseltonmediagroup.com 
 - Responsible for overall project coordination, planning, and execution.
 - Define project goals, milestones, and timelines.
 - Manage team resources and budgets.
